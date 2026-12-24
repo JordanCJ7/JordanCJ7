@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Janitha Gamage&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 59, Total Commits  (last year) : 1453, Total PRs: 404, Total Issues: 191, Contributed to (last year): 26</desc>
+        <desc id="descId">Total Stars Earned: 59, Total Commits  (last year) : 1454, Total PRs: 404, Total Issues: 191, Contributed to (last year): 26</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 45.32982340040194;
+        stroke-dashoffset: 45.49398087216359;
       }
     }
   
