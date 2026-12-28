@@ -2,17 +2,17 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="Janitha Gamage — Full-Stack Engineer and Product Strategist" src="./assets/hero-dark.svg" width="100%" />
+    <img alt="Janitha Gamage — Open-Source Contributor, Game Developer, Systems Builder" src="./assets/hero-dark.svg" width="100%" />
   </picture>
 </div>
 
 <p align="center">
-  <a href="https://janithagamage.furo.lk"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/janithagamage/"><img src="https://img.shields.io/badge/LinkedIn-0072B1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://medium.com/@janithasuranjana2001"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
-  <a href="https://x.com/JanithaGamage01"><img src="https://img.shields.io/badge/X-111827?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" /></a>
-  <a href="https://instagram.com/janitha.gamage.01"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="mailto:janithasuranjana2001@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://janitha-gamage-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/janithagamage/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+  <a href="https://medium.com/@janithasuranjana2001"><img src="https://img.shields.io/badge/Medium-161b22?style=for-the-badge&logo=medium&logoColor=ffffff" alt="Medium" /></a>
+  <a href="https://x.com/JanithaGamage01"><img src="https://img.shields.io/badge/X-161b22?style=for-the-badge&logo=x&logoColor=ffffff" alt="X (Twitter)" /></a>
+  <a href="https://instagram.com/janitha.gamage.01"><img src="https://img.shields.io/badge/Instagram-161b22?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
+  <a href="mailto:janithasuranjana2001@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
 </p>
 
 ## About & Focus
@@ -20,65 +20,66 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>About Me</strong><br /><br />
-      I'm a <strong>Full-Stack Developer</strong> and <strong>Software Engineering undergraduate at SLIIT</strong>, passionate about building scalable, production-ready web and desktop applications that solve real-world problems with clean engineering and thoughtful product design.<br /><br />
-      Currently shipping user-centric systems at <strong>FuroLabs</strong>.
+      <strong>Who I Am</strong><br /><br />
+      Active <strong>open-source contributor</strong>, indie <strong>game developer</strong>, and Software Engineering undergraduate at <strong>SLIIT</strong>.<br /><br />
+      I enjoy building interactive games with custom physics and AI, zero-config developer tools, ML engines, and scalable web &amp; desktop software.
     </td>
     <td width="50%" valign="top">
-      <strong>Snapshot</strong><br /><br />
-      • <strong>Current Focus:</strong> Full-stack engineering at <strong>FuroLabs</strong><br />
-      • <strong>Exploring:</strong> AI automation, Machine Learning, Blockchain &amp; IoT<br />
-      • <strong>Open To:</strong> Open-source, startups &amp; high-impact systems<br />
-      • <strong>Fun Fact:</strong> Gaming &amp; AI-powered web experiences
+      <strong>What I Focus On</strong><br /><br />
+      • <strong>Open Source:</strong> Contributing to community projects, libraries &amp; dev tooling (<code>400+ PRs</code>, <code>190+ Issues</code>)<br />
+      • <strong>Game Dev:</strong> Interactive PC &amp; web games — Minimax AI, 60 FPS particle physics &amp; procedural audio (<code>C# / .NET 9</code>, <code>C++</code>, <code>TS</code>)<br />
+      • <strong>Engineering &amp; AI:</strong> ML forecasting engines, cross-platform desktop apps &amp; cloud systems<br />
+      • <strong>Always Open To:</strong> Open-source collaborations, game jams &amp; ambitious builds
     </td>
   </tr>
 </table>
 
 ## Featured Projects
 
-| Project | Description | Stack | Link |
-| :--- | :--- | :--- | :---: |
-| **MotionFlow Studio** | Offline-first cross-platform animation and media studio with precise frame pacing and dynamic scaling | `TypeScript` | [Repo](https://github.com/JordanCJ7/MotionFlow-Studio) |
-| **GoldML Intelligence System** | Supervised ML engine for gold price forecasting, trend classification, volatility risk & Buy/Hold/Sell decisions | `Python` · `ML` | [Repo](https://github.com/JordanCJ7/GoldML-Intelligence-System) |
-| **dotenv-guardrail** | Zero-config CLI for `.env` pre-flight security, secret-leak, and configuration drift checks | `TypeScript` | [Repo](https://github.com/JordanCJ7/dotenv-guardrail) |
-| **FoodieFly** | Cloud-native food ordering and delivery platform built with microservices | `MERN` · `Docker` | [Repo](https://github.com/JordanCJ7/FoodieFly) |
-| **Tic-Tac-Fusion** | Desktop strategy game featuring Minimax AI, 60 FPS particle physics, and procedural audio | `C#` · `.NET 9 WPF` | [Repo](https://github.com/JordanCJ7/Tic-Tac-Fusion) |
+| Project | Category | Description | Stack | Link |
+| :--- | :---: | :--- | :--- | :---: |
+| **Tic-Tac-Fusion** | `Game Dev` | Next-gen PC strategy game with neon glassmorphism UI, Minimax AI, 60 FPS particle physics & procedural audio | `C#` · `.NET 9 WPF` | [Repo](https://github.com/JordanCJ7/Tic-Tac-Fusion) |
+| **MotionFlow Studio** | `Desktop App` | Offline-first cross-platform animation & media studio with millisecond frame pacing and dynamic scaling | `TypeScript` | [Repo](https://github.com/JordanCJ7/MotionFlow-Studio) |
+| **dotenv-guardrail** | `Open Source CLI` | Zero-config CLI for `.env` pre-flight security, secret-leak detection, and configuration drift checks | `TypeScript` | [Repo](https://github.com/JordanCJ7/dotenv-guardrail) |
+| **GoldML Intelligence System** | `ML System` | Supervised ML suite for gold price forecasting, trend classification, volatility risk & Buy/Hold/Sell signals | `Python` · `ML` | [Repo](https://github.com/JordanCJ7/GoldML-Intelligence-System) |
+| **FoodieFly** | `Microservices` | Cloud-native food ordering and delivery platform built with containerized microservices | `MERN` · `Docker` | [Repo](https://github.com/JordanCJ7/FoodieFly) |
+| **SolariX** | `Smart Grid` | Smart solar microgrid energy trading platform | `C#` | [Repo](https://github.com/JordanCJ7/SolariX) |
 
 ## Technical Stack
 
 <p align="left">
   <strong>Languages</strong><br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,js,ts,py,cpp,cs,kotlin,dart&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,js,ts,py,cpp,cs,kotlin,dart&theme=light" />
-    <img src="https://skillicons.dev/icons?i=java,js,ts,py,cpp,cs,kotlin,dart&theme=dark" alt="Languages: Java, JavaScript, TypeScript, Python, C++, C#, Kotlin, Dart" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cjs%2Cts%2Cpy%2Ccpp%2Ccs%2Ckotlin%2Cdart&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cjs%2Cts%2Cpy%2Ccpp%2Ccs%2Ckotlin%2Cdart&theme=light" />
+    <img src="https://skillicons.dev/icons?i=java%2Cjs%2Cts%2Cpy%2Ccpp%2Ccs%2Ckotlin%2Cdart&theme=dark" alt="Languages: Java, JavaScript, TypeScript, Python, C++, C#, Kotlin, Dart" />
   </picture>
 </p>
 
 <p align="left">
-  <strong>Frontend</strong><br />
+  <strong>Frontend &amp; UI</strong><br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,react,angular,nextjs,tailwind&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,react,angular,nextjs,tailwind&theme=light" />
-    <img src="https://skillicons.dev/icons?i=html,css,react,angular,nextjs,tailwind&theme=dark" alt="Frontend: HTML, CSS, React, Angular, Next.js, Tailwind CSS" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Creact%2Cangular%2Cnextjs%2Ctailwind%2Cflutter%2Cfigma&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Creact%2Cangular%2Cnextjs%2Ctailwind%2Cflutter%2Cfigma&theme=light" />
+    <img src="https://skillicons.dev/icons?i=html%2Ccss%2Creact%2Cangular%2Cnextjs%2Ctailwind%2Cflutter%2Cfigma&theme=dark" alt="Frontend and UI: HTML, CSS, React, Angular, Next.js, Tailwind CSS, Flutter, Figma" />
   </picture>
 </p>
 
 <p align="left">
-  <strong>Backend &amp; DevOps</strong><br />
+  <strong>Backend, Game &amp; DevTools</strong><br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,php,graphql,postman,docker&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,php,graphql,postman,docker&theme=light" />
-    <img src="https://skillicons.dev/icons?i=nodejs,express,php,graphql,postman,docker&theme=dark" alt="Backend and DevOps: Node.js, Express, PHP, GraphQL, Postman, Docker" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cdotnet%2Cphp%2Cgraphql%2Cdocker%2Cgit%2Cgithub%2Cpostman&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cdotnet%2Cphp%2Cgraphql%2Cdocker%2Cgit%2Cgithub%2Cpostman&theme=light" />
+    <img src="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cdotnet%2Cphp%2Cgraphql%2Cdocker%2Cgit%2Cgithub%2Cpostman&theme=dark" alt="Backend, Game and DevTools: Node.js, Express, .NET, PHP, GraphQL, Docker, Git, GitHub, Postman" />
   </picture>
 </p>
 
 <p align="left">
-  <strong>Data, Cloud &amp; Mobile</strong><br />
+  <strong>Databases &amp; Cloud</strong><br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,mongodb,firebase,gcp,vercel,flutter,figma&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql,mongodb,firebase,gcp,vercel,flutter,figma&theme=light" />
-    <img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,gcp,vercel,flutter,figma&theme=dark" alt="Data, Cloud and Mobile: MySQL, MongoDB, Firebase, GCP, Vercel, Flutter, Figma" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql%2Cmongodb%2Cfirebase%2Cgcp%2Cvercel&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql%2Cmongodb%2Cfirebase%2Cgcp%2Cvercel&theme=light" />
+    <img src="https://skillicons.dev/icons?i=mysql%2Cmongodb%2Cfirebase%2Cgcp%2Cvercel&theme=dark" alt="Databases and Cloud: MySQL, MongoDB, Firebase, GCP, Vercel" />
   </picture>
 </p>
 
