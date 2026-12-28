@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" role="img" aria-label="Janitha Gamage - Full-Stack Engineer and Product Strategist">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f6f8fa"/>
+    </linearGradient>
+    <linearGradient id="accent-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0969da"/>
+      <stop offset="55%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <radialGradient id="glow-light" cx="85%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.10"/>
+      <stop offset="60%" stop-color="#6366f1" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card-clip-light">
+      <rect x="1" y="1" width="898" height="198" rx="16"/>
+    </clipPath>
+    <pattern id="grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#d0d7de" stroke-width="0.6" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#card-clip-light)">
+    <rect x="1" y="1" width="898" height="198" rx="16" fill="url(#bg-light)"/>
+    <rect x="1" y="1" width="898" height="198" fill="url(#glow-light)"/>
+    <rect x="540" y="0" width="360" height="200" fill="url(#grid-light)" opacity="0.7"/>
+    <rect x="1" y="1" width="898" height="3" fill="url(#accent-light)"/>
+
+    <!-- Subtle minimalist decorative elements -->
+    <g transform="translate(650, 42)" opacity="0.95">
+      <rect x="0" y="0" width="204" height="116" rx="12" fill="#ffffff" fill-opacity="0.88" stroke="#d0d7de" stroke-width="1"/>
+      <circle cx="18" cy="18" r="4" fill="#ff5f56" opacity="0.85"/>
+      <circle cx="32" cy="18" r="4" fill="#ffbd2e" opacity="0.85"/>
+      <circle cx="46" cy="18" r="4" fill="#27c93f" opacity="0.85"/>
+      <text x="18" y="48" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#59636e">const <tspan fill="#0550ae">dev</tspan> = {</text>
+      <text x="30" y="68" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#59636e">role: <tspan fill="#0a3069">'Full-Stack'</tspan>,</text>
+      <text x="30" y="86" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#59636e">base: <tspan fill="#0a3069">'FuroLabs'</tspan>,</text>
+      <text x="18" y="104" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#59636e">};</text>
+    </g>
+
+    <!-- Primary Text Content -->
+    <text x="48" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#1f2328" letter-spacing="-0.5">
+      Janitha Gamage
+    </text>
+    <text x="336" y="73" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" font-weight="500" fill="#59636e">
+      @JordanCJ7
+    </text>
+
+    <text x="48" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#59636e">
+      Full-Stack Engineer <tspan fill="#d0d7de">·</tspan> Product Strategist <tspan fill="#d0d7de">·</tspan> Building @ <tspan fill="#0969da" font-weight="600">FuroLabs</tspan>
+    </text>
+
+    <!-- Status Pill -->
+    <g transform="translate(48, 134)">
+      <rect x="0" y="0" width="318" height="30" rx="15" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+      <circle cx="17" cy="15" r="4.5" fill="#1a7f37"/>
+      <circle cx="17" cy="15" r="7.5" fill="#1a7f37" fill-opacity="0.18"/>
+      <text x="31" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#24292f">
+        Open to impactful engineering &amp; open-source
+      </text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="898" height="198" rx="16" fill="none" stroke="#d0d7de" stroke-width="1.2"/>
+</svg>

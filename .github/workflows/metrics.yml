@@ -23,48 +23,83 @@ jobs:
         with:
           fetch-depth: 0
 
-      # Step 1: Generate Classic GitHub Readme Stats Card
-      - name: Generate Readme Stats Card
+      # Step 1: Generate GitHub Readme Stats Cards (Dark & Light)
+      - name: Generate Readme Stats Card (Dark)
         uses: stats-organization/github-readme-stats-action@main
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           card: stats
-          path: assets/github-readme-stats.svg
-          options: |
-            username: JordanCJ7
-            theme: vision-friendly-dark
-            show_icons: true
-            count_private: true
-            include_all_commits: true
+          path: assets/github-readme-stats-dark.svg
+          fail_on_error: true
+          options: "username=JordanCJ7&theme=github_dark&bg_color=0d1117&hide_border=true&show_icons=true&include_all_commits=true&count_private=true"
 
-      # Step 2: Generate Top Languages Card
-      - name: Generate Top Languages Card
+      - name: Generate Readme Stats Card (Light)
+        uses: stats-organization/github-readme-stats-action@main
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          card: stats
+          path: assets/github-readme-stats-light.svg
+          fail_on_error: true
+          options: "username=JordanCJ7&theme=default&bg_color=ffffff&hide_border=true&show_icons=true&include_all_commits=true&count_private=true"
+
+      # Step 2: Generate Top Languages Cards (Dark & Light)
+      - name: Generate Top Languages Card (Dark)
         uses: stats-organization/github-readme-stats-action@main
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           card: top-langs
-          path: assets/top-langs.svg
-          options: |
-            username: JordanCJ7
-            theme: vision-friendly-dark
-            layout: compact
-            count_private: true
-            include_all_commits: true
+          path: assets/top-langs-dark.svg
+          fail_on_error: true
+          options: "username=JordanCJ7&theme=github_dark&bg_color=0d1117&hide_border=true&layout=compact&langs_count=8&count_private=true"
 
-      # Step 3: Contribution Grid Snake Animation
+      - name: Generate Top Languages Card (Light)
+        uses: stats-organization/github-readme-stats-action@main
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          card: top-langs
+          path: assets/top-langs-light.svg
+          fail_on_error: true
+          options: "username=JordanCJ7&theme=default&bg_color=ffffff&hide_border=true&layout=compact&langs_count=8&count_private=true"
+
+      # Step 3: Contribution Grid Snake Animation (Dark & Light)
       - name: Generate Snake Animation
         uses: platane/snk/svg-only@v3
         with:
           github_user_name: JordanCJ7
           outputs: |
             assets/github-contribution-grid-snake-dark.svg?palette=github-dark
+            assets/github-contribution-grid-snake-light.svg?palette=github-light
 
-      # Step 4: Commit and Push all generated assets back to repository
+      # Step 4: Resilient Fetch for Streak Stats & Activity Graph (Dark & Light)
+      - name: Fetch Streak Stats & Activity Graph
+        shell: bash
+        run: |
+          fetch_svg() {
+            local url="$1"
+            local dest="$2"
+            local tmp
+            tmp="$(mktemp)"
+            if curl -fsSL --max-time 25 "$url" -o "$tmp" && grep -qi "<svg" "$tmp"; then
+              mv "$tmp" "$dest"
+              echo "Updated $dest"
+            else
+              rm -f "$tmp"
+              echo "::warning::Failed to refresh $dest, keeping existing file"
+            fi
+          }
+
+          fetch_svg "https://streak-stats.demolab.com/?user=JordanCJ7&theme=github-dark-blue&background=0d1117&hide_border=true" "assets/streak-dark.svg"
+          fetch_svg "https://streak-stats.demolab.com/?user=JordanCJ7&theme=default&background=ffffff&hide_border=true" "assets/streak-light.svg"
+          fetch_svg "https://github-readme-activity-graph.vercel.app/graph?username=JordanCJ7&theme=github-compact&bg_color=0d1117&hide_border=true" "assets/activity-graph-dark.svg"
+          fetch_svg "https://github-readme-activity-graph.vercel.app/graph?username=JordanCJ7&theme=minimal&bg_color=ffffff&hide_border=true" "assets/activity-graph-light.svg"
+
+      # Step 5: Commit and Push all generated assets back to repository
       - name: Commit & Push Assets
+        shell: bash
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/*.svg
+          git add -A assets/
           if [ -n "$(git status --porcelain assets/)" ]; then
             git commit -m "auto: update profile metrics and assets [skip ci]"
             git pull --rebase origin ${{ github.ref_name }}
@@ -72,3 +107,13 @@ jobs:
           else
             echo "No changes in assets to commit."
           fi
+
+      # Step 6: Update Latest Medium Articles in README.md
+      - name: Update Latest Medium Posts
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://medium.com/feed/@janithasuranjana2001"
+          max_post_count: 5
+          comment_tag_name: "BLOG-POST-LIST"
+          commit_message: "auto: update latest blog posts [skip ci]"
+          gh_token: ${{ secrets.GITHUB_TOKEN }}
