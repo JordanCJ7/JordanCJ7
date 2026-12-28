@@ -1,16 +1,16 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="Janitha Gamage — Open-Source Contributor, Game Developer, Systems Builder" src="./assets/hero-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+    <img alt="Janitha Gamage - Open-Source Contributor, Game Developer, Systems Builder" src="./assets/banner-dark.svg" width="100%" />
   </picture>
 </div>
 
 <p align="center">
   <a href="https://janitha-gamage-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/janithagamage/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/janithagamage/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBBNjZDMiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
   <a href="https://medium.com/@janithasuranjana2001"><img src="https://img.shields.io/badge/Medium-161b22?style=for-the-badge&logo=medium&logoColor=ffffff" alt="Medium" /></a>
-  <a href="https://x.com/JanithaGamage01"><img src="https://img.shields.io/badge/X-161b22?style=for-the-badge&logo=x&logoColor=ffffff" alt="X (Twitter)" /></a>
+  <a href="https://x.com/JanithaGamage01"><img src="https://img.shields.io/badge/Twitter-161b22?style=for-the-badge&logo=x&logoColor=ffffff" alt="Twitter" /></a>
   <a href="https://instagram.com/janitha.gamage.01"><img src="https://img.shields.io/badge/Instagram-161b22?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
   <a href="mailto:janithasuranjana2001@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
 </p>
@@ -27,7 +27,7 @@
     <td width="50%" valign="top">
       <strong>What I Focus On</strong><br /><br />
       • <strong>Open Source:</strong> Contributing to community projects, libraries &amp; dev tooling (<code>400+ PRs</code>, <code>190+ Issues</code>)<br />
-      • <strong>Game Dev:</strong> Interactive PC &amp; web games — Minimax AI, 60 FPS particle physics &amp; procedural audio (<code>C# / .NET 9</code>, <code>C++</code>, <code>TS</code>)<br />
+      • <strong>Game Dev:</strong> Interactive PC &amp; web games: Minimax AI, 60 FPS particle physics &amp; procedural audio (<code>C# / .NET 9</code>, <code>C++</code>, <code>TS</code>)<br />
       • <strong>Engineering &amp; AI:</strong> ML forecasting engines, cross-platform desktop apps &amp; cloud systems<br />
       • <strong>Always Open To:</strong> Open-source collaborations, game jams &amp; ambitious builds
     </td>
@@ -129,17 +129,15 @@
 ## Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
-- [Why Big Tech Wants You Dependent, Not Skilled](https://medium.com/software-engineering-blogs/why-big-tech-wants-you-dependent-not-skilled-9b6feab3ff09?source=rss-329b8edcce84------2)
-- [Beginner’s Guide to Mastering APIs with Postman and HTTPie](https://medium.com/@janithasuranjana2001/beginners-guide-to-apis-calling-your-first-api-with-postman-ed33df9cf69b?source=rss-329b8edcce84------2)
-- [Markdown Mastery: The Power of Plain Text Formatting](https://medium.com/@janithasuranjana2001/markdown-mastery-part-1-the-power-of-plain-text-formatting-7dbb1a73ccb5?source=rss-329b8edcce84------2)
+_Latest Medium articles update automatically every day._
 <!-- BLOG-POST-LIST:END -->
 
 ## Certifications & Achievements
 
-- **Postman API Fundamentals – Student Expert** (Apr 2025)
-- **Introduction to Git** — Microsoft Learn
-- **Introduction to GitHub** — Microsoft Learn
-- **GitHub Copilot Fundamentals** — Microsoft Learn
+- **Postman API Fundamentals: Student Expert** (Apr 2025)
+- **Introduction to Git** (Microsoft Learn)
+- **Introduction to GitHub** (Microsoft Learn)
+- **GitHub Copilot Fundamentals** (Microsoft Learn)
 
 <details>
   <summary><strong>View GitHub Profile Trophies</strong></summary>
