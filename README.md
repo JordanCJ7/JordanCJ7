@@ -129,7 +129,9 @@
 ## Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
-_Latest Medium articles update automatically every day._
+- [Why Big Tech Wants You Dependent, Not Skilled](https://medium.com/software-engineering-blogs/why-big-tech-wants-you-dependent-not-skilled-9b6feab3ff09?source=rss-329b8edcce84------2)
+- [Beginner's Guide to Mastering APIs with Postman and HTTPie](https://medium.com/@janithasuranjana2001/beginners-guide-to-apis-calling-your-first-api-with-postman-ed33df9cf69b?source=rss-329b8edcce84------2)
+- [Markdown Mastery: The Power of Plain Text Formatting](https://medium.com/@janithasuranjana2001/markdown-mastery-part-1-the-power-of-plain-text-formatting-7dbb1a73ccb5?source=rss-329b8edcce84------2)
 <!-- BLOG-POST-LIST:END -->
 
 ## Certifications & Achievements
