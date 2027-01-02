@@ -147,9 +147,9 @@
   <p align="center">
     <a href="https://github.com/ryo-ma/github-profile-trophy">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy-ruddy-three.vercel.app/?username=JordanCJ7&theme=onedark&icon=classic&no-bg=true&no-frame=true" />
-        <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy-ruddy-three.vercel.app/?username=JordanCJ7&theme=flat&icon=classic&no-bg=true&no-frame=true" />
-        <img src="https://github-profile-trophy-ruddy-three.vercel.app/?username=JordanCJ7&theme=onedark&icon=classic&no-bg=true&no-frame=true" alt="GitHub Profile Trophies" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy-ruddy-three.vercel.app/?username=JordanCJ7&theme=onedark&icon=classic&no-bg=true&no-frame=true&column=5&row=2&margin-w=12&margin-h=12" />
+        <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy-ruddy-three.vercel.app/?username=JordanCJ7&theme=flat&icon=classic&no-bg=true&no-frame=true&column=5&row=2&margin-w=12&margin-h=12" />
+        <img src="https://github-profile-trophy-ruddy-three.vercel.app/?username=JordanCJ7&theme=onedark&icon=classic&no-bg=true&no-frame=true&column=5&row=2&margin-w=12&margin-h=12" alt="GitHub Profile Trophies" />
       </picture>
     </a>
   </p>
