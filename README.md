@@ -47,7 +47,7 @@
 
 ## Technical Stack
 
-<p align="left">
+<p align="center">
   <strong>Languages</strong><br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cjs%2Cts%2Cpy%2Ccpp%2Ccs%2Ckotlin%2Cdart&theme=dark" />
@@ -56,7 +56,7 @@
   </picture>
 </p>
 
-<p align="left">
+<p align="center">
   <strong>Frontend &amp; UI</strong><br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Creact%2Cangular%2Cnextjs%2Ctailwind%2Cflutter%2Cfigma&theme=dark" />
@@ -65,7 +65,7 @@
   </picture>
 </p>
 
-<p align="left">
+<p align="center">
   <strong>Backend, Game &amp; DevTools</strong><br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cdotnet%2Cphp%2Cgraphql%2Cdocker%2Cgit%2Cgithub%2Cpostman&theme=dark" />
@@ -74,7 +74,7 @@
   </picture>
 </p>
 
-<p align="left">
+<p align="center">
   <strong>Databases &amp; Cloud</strong><br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql%2Cmongodb%2Cfirebase%2Cgcp%2Cvercel&theme=dark" />
